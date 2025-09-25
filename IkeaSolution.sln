@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ikea.Pl", "Ikea.Pl\Ikea.Pl.csproj", "{177E3639-06E2-4C8C-BC3C-CF76E6B41109}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ikea.BLL", "Ikea.BLL\Ikea.BLL.csproj", "{A6AEFF73-1A15-49E0-B0BA-8E374359E926}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ikea.DAl", "Ikea.DAl\Ikea.DAl.csproj", "{F030396C-F1F5-4D12-8DE9-887081E506DB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{177E3639-06E2-4C8C-BC3C-CF76E6B41109}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{177E3639-06E2-4C8C-BC3C-CF76E6B41109}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{177E3639-06E2-4C8C-BC3C-CF76E6B41109}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{177E3639-06E2-4C8C-BC3C-CF76E6B41109}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6AEFF73-1A15-49E0-B0BA-8E374359E926}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6AEFF73-1A15-49E0-B0BA-8E374359E926}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6AEFF73-1A15-49E0-B0BA-8E374359E926}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6AEFF73-1A15-49E0-B0BA-8E374359E926}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F030396C-F1F5-4D12-8DE9-887081E506DB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F030396C-F1F5-4D12-8DE9-887081E506DB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F030396C-F1F5-4D12-8DE9-887081E506DB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F030396C-F1F5-4D12-8DE9-887081E506DB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B0A8E392-B61B-4579-A5E1-C533F0D04EC7}
+	EndGlobalSection
+EndGlobal
